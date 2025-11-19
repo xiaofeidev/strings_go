@@ -1,0 +1,10 @@
+# Android 多语言字符串资源自动生成工具 - 依赖列表
+
+# pandas - 用于读取和处理CSV/Excel文件
+pandas>=2.3.3
+
+# openpyxl - 用于读取.xlsx格式的Excel文件
+openpyxl>=3.1.5
+
+# xlrd - 用于读取.xls格式的Excel文件（可选）
+# xlrd>=2.0.0

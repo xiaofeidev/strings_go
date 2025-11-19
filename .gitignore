@@ -1,0 +1,10 @@
+*.svg
+res/
+res_new/
+.idea/
+.vscode/
+AGENTS.md
+CLAUDE.md
+__pycache__/
+*.csv
+*.xlsx
